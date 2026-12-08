@@ -1,0 +1,24 @@
+# Node
+node_modules/
+dist/
+.output/
+
+# Java / Maven
+backend/target/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
